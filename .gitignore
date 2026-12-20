@@ -1,0 +1,17 @@
+.env
+.env.*
+!.env.example
+*.duckdb
+*.db
+*.zip
+*.npy
+*.npz
+*.jsonl
+.ipynb_checkpoints/
+__pycache__/
+.venv/
+cache/
+*.csv
+*.tsv
+*.xpt
+*.asc

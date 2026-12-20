@@ -14,9 +14,17 @@
 ## Limitations
 BERT-Tiny trained on a 12,000-example subset versus 32,000 examples for custom models, with fewer epochs. This is not a compute-controlled conclusion about all transformers; class overlap and minority-category recall remained challenges.
 
-## Public case study
+## Project files
 
-This repository summarizes the experiment and recorded evaluation. The original academic notebooks and technical report are not included in the public repository because they contain course-specific material. The project used the HuffPost News Category dataset, TensorFlow and Hugging Face Transformers. Model weights and raw data are not distributed.
+- [01_data_and_baseline.ipynb](01_data_and_baseline.ipynb)
+- [02_cnn_bert_comparison.ipynb](02_cnn_bert_comparison.ipynb)
+- [technical_report.pdf](technical_report.pdf)
+
+The portfolio notebooks preserve selected original implementation and aggregate outputs. Course prompts, assessment responses, grading code, raw article previews and submission checklists were removed. Notebooks have been syntax-checked, not retrained after editing.
+
+The technical report retains the original experiment, recorded metrics, limitations, references and AI-use disclosure.
+
+Use the HuffPost News Category dataset referenced by the notebooks and follow the original split/seed logic. Model weights and raw article data are not included; rerun training to reproduce checkpoints.
 
 ## Provenance and disclosure
 Boston University M.S. Data Science coursework. Portfolio presentation reorganized with AI assistance; original implementation and recorded analysis retained where available. Notebook-specific AI-use acknowledgments are preserved where present. Results checked against saved artifacts; notebooks not rerun end-to-end.
